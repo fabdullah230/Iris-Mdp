@@ -1,0 +1,93 @@
+.Ticker{
+    display: flex;
+    text-align: start;
+    // align-items: center;
+    justify-content: space-around;
+    align-items: center;
+    font-family: 'Lato', sans-serif;
+    font-size: 15px;
+    background-color: #171b26;
+    padding: 0.4rem;
+    border-radius: 0.25rem;
+    margin-bottom: 0.5rem;
+    span{
+        color: #567F9C;
+    }
+    .container-symbol{
+        color: white;
+        font-weight: 500;
+        font-size: 18px;
+        text-align: start;
+        .container-exchange-trade{
+            padding-top: 0.5rem;
+            display: flex;
+            font-size: 14px;
+        }
+    }
+    .container-last-price{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        color: #D13E52;
+        font-size: 18px;
+        display: flex;
+        justify-content: flex-start;
+        .last-price-bg{
+          &.positive {
+                color: #0CCB81;
+              }
+            
+            &.negative {
+                color: #D13E52;
+            }
+        }
+        .last-price{
+            padding-top: 0.25rem;
+            color: white;
+            font-weight: 400;
+            font-size: 14px;
+  
+        }
+    }
+    .container-change24{
+        display: flex;
+        flex-direction: column;
+        .change24{
+            padding-top: 0.5rem;
+            &.positive {
+                color: #0CCB81;
+              }
+            
+            &.negative {
+                color: #D13E52;
+            }
+        }
+    }
+    .container-high24{
+        display: flex;
+        flex-direction: column;
+        .high24{
+            padding-top: 0.5rem;
+            color: white;
+            font-weight: 400;
+        }
+    }
+    .container-low24{
+        display: flex;
+        flex-direction: column;
+        .low24{
+            padding-top: 0.5rem;
+            color: white;
+            font-weight: 400;
+        }
+    }
+    .container-volume24{
+        display: flex;
+        flex-direction: column;
+        .volume24{
+            padding-top: 0.5rem;
+            color: white;
+            font-weight: 400;
+        }
+    }
+}

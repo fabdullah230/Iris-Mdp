@@ -1,0 +1,35 @@
+Orderbook Data Type
+
+OrderBookData = [
+    bids: [
+        {
+            price: 2451.31, 
+        }
+    ],
+    asks: [
+        {
+            price: 2451.31,
+            amount: 0
+        }
+    ]
+]
+
+MarketTrade Data Type
+[
+    {
+        "id": 0,
+        "timestamp": 1707465520,
+        "side": "buy",
+        "symbol": "ETH_USDT",
+        "amount": 0.3334,
+        "price": 2454.4
+    },
+    {
+        "id": 1,
+        "timestamp": 1707465526,
+        "side": "sell",
+        "symbol": "ETH_USDT",
+        "amount": 0.001,
+        "price": 2454.68
+    }
+]

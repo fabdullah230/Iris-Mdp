@@ -1,0 +1,42 @@
+.OrderTradeHistory {
+    font-family: 'Lato', sans-serif;
+    background-color: #171b26;
+    padding: 0.5rem;
+    border-radius: 0.25rem;
+    margin-top: 0.5rem;
+    height: 11rem;
+     .container-table {
+        padding: 0rem 0.5rem 0rem 0.5rem;
+        margin-bottom: 3rem;
+        .table-bid {
+          thead {
+            th {
+              font-size: 14px;
+              color: #567F9C;
+              font-weight: 700;
+              padding-right: 0.75rem;
+              &.selected {
+                color: #fff;
+              }
+            }
+          }
+        }
+      }
+    .body{
+      color: white;
+      display: block;
+      .text {  
+        margin-bottom: 1rem;
+        
+        span.login {
+          color: #567F9C;
+          font-weight: 700;
+        }
+        
+        span.sign-up {
+          color: #567F9C;
+          font-weight: 700;
+        }
+      }
+    }
+  }
