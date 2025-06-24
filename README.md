@@ -8,7 +8,7 @@ Iris Crypto OMS (Order Management System) is a full-stack application for managi
 - Multi-exchange support:
     - Binance
     - KuCoin
-    - GateIO
+    - Gate.io
 - Order book monitoring
 - Ticker updates with 24-hour statistics
 - Unified symbol format (BASE_QUOTE) across exchanges
