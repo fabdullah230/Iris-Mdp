@@ -1,36 +1,67 @@
 .TradePage {
-  background-color: #131722;
+  height: 100vh;
   display: flex;
   flex-direction: column;
+  background-color: #131722;
+  color: #ffffff;
+  overflow: hidden;
 
-  .body {
+  * {
+    box-sizing: border-box;
+  }
+
+  .header-section {
+    flex-shrink: 0;
+    z-index: 10;
+  }
+
+  .exchange-ticker-section {
+    flex-shrink: 0;
+    background-color: #1e2329;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .main-content {
+    flex: 1;
     display: flex;
-    justify-content: space-around;
-    margin-top: 0.5rem;
+    gap: 2px;
+    padding: 2px;
+    overflow: hidden;
+    background-color: #0b0e11;
 
-    .middle-section {
-      flex: 70%;
-      margin: 0 0.5rem;
-      height: 75vh;
-      .tradingviewchart-container{
+    .left-panel {
+      flex: 1;
+      display: flex;
+      min-width: 0;
+
+      .chart-wrapper {
+        flex: 1;
+        background-color: #171b26;
+        border-radius: 4px;
+        overflow: hidden;
+        position: relative;
       }
     }
 
-    .right-section {
-      flex: 30%;
+    .right-panel {
+      width: 400px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
 
-      .container-order-book-market-trade {
-        display: flex;
-        justify-content: space-around;
+      .orderbook-wrapper {
+        flex: 1;
+        background-color: #171b26;
+        border-radius: 4px;
+        overflow: hidden;
+        min-height: 0;
+      }
 
-        .order-book {
-          flex: 50%;
-          margin-right: 0.5rem;
-        }
-
-        .market-trade {
-          flex: 50%;
-        }
+      .trades-wrapper {
+        height: 300px;
+        background-color: #171b26;
+        border-radius: 4px;
+        overflow: hidden;
       }
     }
   }

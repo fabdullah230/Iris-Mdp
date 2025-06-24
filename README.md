@@ -13,6 +13,9 @@ Iris Crypto MDP connects to major exchanges such as Binance, Gate.io and Kucoin 
 - Ticker updates with 24-hour statistics
 - Unified symbol format (BASE_QUOTE) across exchanges
 
+## Overview
+![Iris Crypto MDP Screenshot](/docs/images/mdp-home.png)
+
 ## Technology Stack
 
 ### Backend (mdp-server)

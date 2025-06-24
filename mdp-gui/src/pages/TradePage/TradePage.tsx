@@ -367,44 +367,41 @@ const TradePage: React.FunctionComponent<TradePageProps> = () => {
   }
 
   return (
-      <>
-        <div className="TradePage">
-          <Header></Header>
-          <div className="body">
-            <div className="middle-section">
-              <ExchangeSymbolSelectorTicker
-                  exchanges={exchanges}
+      <div className="TradePage">
+        <div className="header-section">
+          <Header />
+        </div>
+
+        <div className="exchange-ticker-section">
+          <ExchangeSymbolSelectorTicker
+              exchanges={exchanges}
+              selectedExchange={selectedExchange}
+              onExchangeChange={handleExchangeChange}
+              currencyPair="ETHUSDT"
+              tickerData={tickerData}
+          />
+        </div>
+
+        <div className="main-content">
+          <div className="left-panel">
+            <div className="chart-wrapper">
+              <TradingViewAdvancedChart
                   selectedExchange={selectedExchange}
-                  onExchangeChange={handleExchangeChange}
-                  currencyPair="ETHUSDT"
-                  tickerData={tickerData}
-              ></ExchangeSymbolSelectorTicker>
-              <div className="tradingviewchart-container">
-                <TradingViewAdvancedChart
-                    selectedExchange={selectedExchange}
-                    selectedSymbol={selectedSymbol.replace("_", "").replace("-", "").toUpperCase()}
-                ></TradingViewAdvancedChart>
-              </div>
-              <OrderTradeHistory></OrderTradeHistory>
+                  selectedSymbol={selectedSymbol.replace("_", "").replace("-", "").toUpperCase()}
+              />
             </div>
-            <div className="right-section">
-              <div className="container-order-book-market-trade">
-                <div className="order-book">
-                  <OrderBook orderBookdata={orderBookData}></OrderBook>
-                </div>
-                <div className="market-trade">
-                  <MarketTrades marketTradeDataArray={marketTradesDataArray}></MarketTrades>
-                </div>
-              </div>
-              <div className="container-market-manual-trade">
-                <div className="manual-trade">
-                  <ManualTrade></ManualTrade>
-                </div>
-              </div>
+          </div>
+
+          <div className="right-panel">
+            <div className="orderbook-wrapper">
+              <OrderBook orderBookdata={orderBookData} />
+            </div>
+            <div className="trades-wrapper">
+              <MarketTrades marketTradeDataArray={marketTradesDataArray} />
             </div>
           </div>
         </div>
-      </>
+      </div>
   );
 };
 

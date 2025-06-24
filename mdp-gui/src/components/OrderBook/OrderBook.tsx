@@ -20,80 +20,63 @@ interface OrderBookProps {
 }
 
 const OrderBook: React.FunctionComponent<OrderBookProps> = ({ orderBookdata }) => {
-
-  // Extract the latest bids and asks arrays from the data
   const latestBids = orderBookdata?.bids || [];
   const latestAsks = orderBookdata?.asks || [];
 
   return (
-    <>
       <div className="OrderBook">
         <div className="container-title">
-          <div className="title">Order Book</div>
+          <h3 className="title">Order Book</h3>
         </div>
-        <div className="container-table">
-          <table className="table-bid">
-            <thead>
-              <tr>
-                <th>Price</th>
-                <th className="trade-amount fixed-width">Amount</th>
-                <th className="trade-total fixed-width">Total</th>
-              </tr>
-            </thead>
-            <tbody>
-              {latestBids.map((bid, index) => {
-                const {price, amount} = bid;
-                const rowClass = 'green';
-                const total = price * amount;
-
-                return (
-                  <tr key={index}>
-                    <td className={rowClass}>
-                      {price.toLocaleString(undefined, {
-                        minimumFractionDigits: 2,
-                        maximumFractionDigits: 2,
-                      })}
-                    </td>
-                    <td className="trade-amount fixed-width">{amount.toFixed(4)}</td>
-                    <td className="trade-total ">{total.toFixed(4)}</td>
-                  </tr>
-                );
-              })}
-            </tbody>
-          </table>
-          <table className="table-ask">
-            <thead>
-              <tr>
-                <th>Price</th>
-                <th className="trade-amount fixed-width">Amount</th>
-                <th className="trade-total fixed-width">Total</th>
-              </tr>
-            </thead>
-            <tbody>
-              {latestAsks.map((ask, index) => {
-                const {price, amount} = ask;
-                const rowClass = 'red';
-                const total = price * amount;
-
-                return (
-                  <tr key={index}>
-                    <td className={rowClass}>
-                      {price.toLocaleString(undefined, {
-                        minimumFractionDigits: 2,
-                        maximumFractionDigits: 2,
-                      })}
-                    </td>
-                    <td className="trade-amount">{amount.toFixed(4)}</td>
-                    <td className="trade-total">{total.toFixed(4)}</td>
-                  </tr>
-                );
-              })}
-            </tbody>
-          </table>
+        <div className="orderbook-content">
+          <div className="book-headers">
+            <div className="bids-header">Bids</div>
+            <div className="asks-header">Asks</div>
+          </div>
+          <div className="book-content">
+            <div className="bids-container">
+              <table>
+                <thead>
+                <tr>
+                  <th>Price</th>
+                  <th>Amount</th>
+                  <th>Total</th>
+                </tr>
+                </thead>
+                <tbody>
+                {latestBids.map((bid, index) => (
+                    <tr key={index}>
+                      <td className="price">{bid.price.toFixed(2)}</td>
+                      <td>{bid.amount.toFixed(4)}</td>
+                      <td>{(bid.price * bid.amount).toFixed(2)}</td>
+                    </tr>
+                ))}
+                </tbody>
+              </table>
+            </div>
+            <div className="asks-container">
+              <table>
+                <thead>
+                <tr>
+                  <th>Price</th>
+                  <th>Amount</th>
+                  <th>Total</th>
+                </tr>
+                </thead>
+                <tbody>
+                {latestAsks.map((ask, index) => (
+                    <tr key={index}>
+                      <td className="price">{ask.price.toFixed(2)}</td>
+                      <td>{ask.amount.toFixed(4)}</td>
+                      <td>{(ask.price * ask.amount).toFixed(2)}</td>
+                    </tr>
+                ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
         </div>
       </div>
-    </>
   );
 };
-
 export default OrderBook;

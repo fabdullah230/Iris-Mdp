@@ -1,103 +1,33 @@
 .header {
-  font-family: 'Lato', sans-serif;
+  height: 60px;
   display: flex;
-  justify-content: flex-start;
   align-items: center;
-  padding: 10px 16px;
-  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.2);
+  padding: 0 20px;
+  background-color: #171b26;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 
-  .nav-container {
+  .header-container {
     display: flex;
-    margin-left: 40px;
-    gap: 5px;
-    // background-color: green;
+    align-items: center;
+    width: 100%;
 
-    .dropdown {
-      position: relative;
-
-      &:hover .dropdown-content {
-        display: block;
-      }
-    }
-
-    .dropdown-content {
-      padding-top: 10px;
-      display: none;
-      position: absolute;
-      background-color: #333;
-      min-width: 150px;
-      box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
-      z-index: 1;
-    
-      a {
-        color: #fff;
-        padding: 12px 16px;
-        text-decoration: none;
-        display: block;
-      }
-    
-      a:hover {
-        background-color: #555;
-      }
-    }
-    .nav-button-container{
+    .logo-container {
       display: flex;
       align-items: center;
-      justify-content: center;
-      .nav-button{
-        color: white;
-        font-weight: 600;
-        font-size: 17px;
-        display: flex;
-        align-items: center;
-        height: 56px;
-        position: relative;
-        margin-inline-start: 24px;
-        &:hover,
-        &.active {
-          color: #567F9C;
-        }
+      gap: 12px;
+
+      .logo {
+        width: 40px;
+        height: 40px;
+        object-fit: contain;
       }
-      .arrow-img-container {
-        padding: 0.3rem 0 0 0.25rem;
-      
-        &.rotate {
-          padding: 0 0.25rem 0 0;
-          transform: rotate(180deg);
-        }
-      
-        .arrow-image {
-          width: 17.5px;
-          height: min-content;
-        }
+
+      .platform-title {
+        color: #ffffff;
+        font-size: 18px;
+        font-weight: 500;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
       }
     }
   }
-
-  .logo {
-    width: 80px;
-    height: min-content;
-    margin-left: 1rem;
-  }
-}
-
-h1 {
-  margin: 0;
-  flex: 0 0 20%; /* Take 20% width */
-  color: white;
-  font-family: 'Lato', sans-serif;
-  text-align: start;
-  padding-left: 1rem;
-}
-
-.content-container {
-  display: flex;
-  flex: 1; /* Take remaining width */
-  justify-content: space-between;
-}
-
-.auth-container {
-  display: flex;
-  align-items: center;
-  gap: 10px;
 }
