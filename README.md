@@ -1,6 +1,6 @@
-# Iris Crypto OMS
+# Iris Crypto Market Data Platform
 
-Iris Crypto OMS (Order Management System) is a full-stack application for managing and monitoring cryptocurrency trading across multiple exchanges.
+Iris Crypto MDP connects to major exchanges such as Binance, Gate.io and Kucoin to display real time orderbook, trades and ohlc data. Features embedded TradingView charts for chart analysis.
 
 ## Features
 
@@ -15,7 +15,7 @@ Iris Crypto OMS (Order Management System) is a full-stack application for managi
 
 ## Technology Stack
 
-### Backend (oms-server)
+### Backend (mdp-server)
 - Java 17
 - Spring Boot 3.1.2
 - WebSocket support
@@ -23,7 +23,7 @@ Iris Crypto OMS (Order Management System) is a full-stack application for managi
 - Lombok for reducing boilerplate code
 - GSON for JSON processing
 
-### Frontend (oms-gui)
+### Frontend (mdp-gui)
 - React.js
 - WebSocket client implementation
 - Custom UI components
@@ -44,7 +44,7 @@ git clone [repository-url]
 
 2. Backend Setup:
 ```bash
-cd oms-server
+cd mdp-server
 mvn clean install
 mvn spring-boot:run
 ```
@@ -52,7 +52,7 @@ The server will start on `http://localhost:8081`
 
 3. Frontend Setup:
 ```bash
-cd oms-gui
+cd mdp-gui
 npm install
 npm start
 ```
